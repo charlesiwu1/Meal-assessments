@@ -1,0 +1,150 @@
+body {
+  width: 34vw;
+  height: 100vh;
+  background-color: rgb(229, 233, 232);
+  margin: auto;
+  margin-top: 0px;
+}
+
+div > h2 {
+  margin-bottom: 100px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  text-align: center;
+  background-color: #fafaf8;
+  width: 20vw;
+  margin-left: 750px;
+  padding: 30px 20px;
+}
+
+div > h3 {
+  text-align: center;
+}
+
+.paragraph {
+  margin-bottom: 300px;
+}
+
+.meal-button {
+  margin-left: 280px;
+  width: 120px;
+  height: 80px;
+  border-left: 8px solid yellow;
+}
+
+.lunch-button {
+  margin-left: 280px;
+  width: 120px;
+  height: 80px;
+  border-left: 8px solid yellow;
+  margin-top: 40px;
+}
+
+.lunch-h3 {
+  margin-left: 250px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.lunch-h3 + label,
+.lunch-h3 + label + br + label,
+.lunch-h3 + label + br + label + br + label {
+  margin-left: 240px;
+}
+
+.percentage {
+  margin-left: 200px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.percentage + label,
+.percentage + label + br + label,
+.percentage + label + br + label + br + label {
+  margin-left: 200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins";
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ebebeb;
+}
+
+.loginForm {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 2px 2px 15px 10px rgba(0, 0, 0, 0, 0.2);
+  margin-top: 20px;
+}
+
+.loginForm .formHeader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.login-heading {
+  font-weight: 400px;
+  font-size: 25px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 10px;
+  color: #535353;
+}
+
+.inputWrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.inputWrapper input {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  background-color: #ebebeb;
+  outline: none;
+}
+
+.inputWrapper label {
+  color: #2c2c2c;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px;
+}
+
+.error {
+  color: tomato;
+  margin: 5px 0px;
+  font-weight: 300;
+  font-size: small;
+}
+
+.loginForm button {
+  border: none;
+  padding: 7px;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  background-color: #2c2c2c;
+  color: #fff;
+}
+
+@media screen and (max-width 448px) {
+  .loginForm {
+    width: 300px;
+  }
+}
